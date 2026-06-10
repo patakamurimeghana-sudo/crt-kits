@@ -1,0 +1,13 @@
+a=True
+print(a)
+b=False
+print(b)
+print(type(b))
+c=a+b
+print(c)
+print(type(c))
+d=a+a
+print(d)
+e=b+b
+print(e)
+print(type(e))

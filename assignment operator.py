@@ -1,0 +1,15 @@
+num=5
+print(f"num = ",num)
+num+=3
+print(f"num = ",num)
+num-=4
+print(f"num = ",num)
+num*=5
+print(f"num = ",num)
+num/=5
+print(f"num = ",num)
+num%=3
+print(f"num = ",num)
+num**=3
+print(f"num = ",num)
+num//=2

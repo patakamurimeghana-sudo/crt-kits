@@ -1,0 +1,9 @@
+lang=['Java','python','C','C++']
+print(lang)
+print(type(lang))
+lang=('Java','python','C','C++')
+print(lang)
+print(type(lang))
+lang={'Java','python','C','C++'}
+print(lang)
+print(type(lang))
